@@ -32,3 +32,4 @@ _Step 1:Prepare a list of design objectives .
 |02|Machine should be portable|
 |03|Machine should be user friendly|
 |04|Machine should be light weight|
+****
