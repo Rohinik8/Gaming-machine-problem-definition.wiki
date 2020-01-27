@@ -24,7 +24,8 @@ A Gaming machine industry wants to create a game that could entertain children w
  
 ### 1.3 Identifying client's objectives
 
-_Step 1:Prepare a list of design objectives 
+_Step 1:Prepare a list of design objectives .
+
 |sl.no|Objectives|
 |-|-|
 |01|Machine should be automatic|
